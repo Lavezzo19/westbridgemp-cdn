@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "protocol_version": 1,
-  "manifest_version": "1.0.2",
-  "generated_at": "2026-12-25T11:19:21.762Z",
+  "manifest_version": "1.0.3",
+  "generated_at": "2026-12-25T11:28:07.705Z",
   "cdn_base_url": "https://lavezzo19.github.io/westbridgemp-cdn",
   "plugin_updates": {
     "windows_x86": {
       "latest_version": "1.0.0",
       "min_required_version": "1.0.0",
       "download_url": "releases/WestbridgeMP-1.0.0-win32.asi",
-      "size": 340992,
-      "crc32": "16c0d7a0",
-      "sha256": "a9c0f3968b0056c7675de47ded2c05bfa461422976210fa721ad107e3f1ff16d",
+      "size": 342016,
+      "crc32": "39d8088b",
+      "sha256": "295f7634ff0693f11f62a05f2688b43453a23ee2abf2e6c4f774bee07c2a0df5",
       "changelog": "WestbridgeMP PC ASI (Win32 x86 + MinHook + lazy BASS + fixed TXD loader)."
     }
   },
@@ -45,6 +45,10 @@
           "crc32": "a22a2007",
           "sha256": "4f4fb3a1661b63bd0d31a5ad553d61f610ac3db77bf9616eaadd8d39c2bf727f"
         }
+      },
+      "metadata": {
+        "wheel_size_front": 0.52,
+        "wheel_size_rear": 0.52
       }
     },
     {
