@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "protocol_version": 1,
-  "manifest_version": "1.0.1",
-  "generated_at": "2026-12-25T10:56:45.922Z",
+  "manifest_version": "1.0.2",
+  "generated_at": "2026-12-25T11:19:21.762Z",
   "cdn_base_url": "https://lavezzo19.github.io/westbridgemp-cdn",
   "plugin_updates": {
     "windows_x86": {
       "latest_version": "1.0.0",
       "min_required_version": "1.0.0",
       "download_url": "releases/WestbridgeMP-1.0.0-win32.asi",
-      "size": 335360,
-      "crc32": "b68255b5",
-      "sha256": "4f442c45334e87d94ca6f05a98ce5238c9d5f4e50590fd1cfb9db97f5aab712c",
+      "size": 340992,
+      "crc32": "16c0d7a0",
+      "sha256": "a9c0f3968b0056c7675de47ded2c05bfa461422976210fa721ad107e3f1ff16d",
       "changelog": "WestbridgeMP PC ASI (Win32 x86 + MinHook + lazy BASS + fixed TXD loader)."
     }
   },
   "stats": {
     "total_assets": 2,
     "total_files": 4,
-    "total_bytes": 1983951
+    "total_bytes": 880851
   },
   "assets": [
     {
@@ -35,15 +35,15 @@
       "files": {
         "dff": {
           "path": "assets/vehicles/cheetah/cheetah.dff",
-          "size": 587744,
-          "crc32": "40190c67",
-          "sha256": "5c1debc332cc01bdb1218fe7fee8a98c7f0a0f882c027a83087fd3ef17f11f84"
+          "size": 268288,
+          "crc32": "5e0605ef",
+          "sha256": "815a75e53736ed1767b67141fef0e7c4a761d5fcec7c7cbc866f0102f35a9402"
         },
         "txd": {
           "path": "assets/vehicles/cheetah/cheetah.txd",
-          "size": 916764,
-          "crc32": "551156d1",
-          "sha256": "afa4ffd28111274102b45e574512e968354d3849f1682fb6a3f40bcc4109d2be"
+          "size": 133120,
+          "crc32": "a22a2007",
+          "sha256": "4f4fb3a1661b63bd0d31a5ad553d61f610ac3db77bf9616eaadd8d39c2bf727f"
         }
       }
     },
