@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "protocol_version": 1,
+  "manifest_version": "1.0.0",
+  "generated_at": "2026-12-25T10:03:38.915Z",
+  "cdn_base_url": "https://lavezzo19.github.io/westbridgemp-cdn",
+  "plugin_updates": {
+    "windows_x86": {
+      "latest_version": "1.0.0",
+      "min_required_version": "1.0.0",
+      "download_url": "releases/WestbridgeMP-1.0.0-win32.asi",
+      "size": 369152,
+      "crc32": "278ec5e4",
+      "sha256": "515b1dea1be02dd263d1b77d45484b72305295031dc966a22dece8ffb21f6d86",
+      "changelog": "Initial release of WestbridgeMP PC ASI (Win32 x86 + MinHook)."
+    }
+  },
+  "stats": {
+    "total_assets": 1,
+    "total_files": 2,
+    "total_bytes": 479443
+  },
+  "assets": [
+    {
+      "mod_id": 2001,
+      "name": "SEB Tactical Skin",
+      "type": "skin",
+      "base_model_id": 287,
+      "priority": "high",
+      "tags": [
+        "skin",
+        "seb",
+        "tactical"
+      ],
+      "files": {
+        "dff": {
+          "path": "assets/skins/seb/seb.dff",
+          "size": 134607,
+          "crc32": "46625749",
+          "sha256": "5c7a7fef91f894fba15d694997e7fef589c7141ce162463752ccbfffa7e03ef1"
+        },
+        "txd": {
+          "path": "assets/skins/seb/seb.txd",
+          "size": 344836,
+          "crc32": "af32e25d",
+          "sha256": "44f6806007a01a95aa71707a84609b56df46e3268d7b9b5ccbcd5a1e87fc31f5"
+        }
+      }
+    }
+  ]
+}
