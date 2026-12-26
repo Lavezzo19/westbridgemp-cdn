@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "protocol_version": 1,
-  "manifest_version": "1.0.4",
-  "generated_at": "2026-12-25T11:44:25.190Z",
+  "manifest_version": "1.0.5",
+  "generated_at": "2026-12-25T13:42:07.203Z",
   "cdn_base_url": "https://lavezzo19.github.io/westbridgemp-cdn",
   "plugin_updates": {
     "windows_x86": {
       "latest_version": "1.0.0",
       "min_required_version": "1.0.0",
       "download_url": "releases/WestbridgeMP-1.0.0-win32.asi",
-      "size": 344576,
-      "crc32": "396827c2",
-      "sha256": "a72836ae57e9e96e11f74cc465e419886b4fa364cdae1dde62c6122e90a4da63",
+      "size": 347648,
+      "crc32": "6317f7ee",
+      "sha256": "56253ffa05696f117abfc0c9eab9503d58cf497b59cfff4cc5a8a5a9aebb9204",
       "changelog": "WestbridgeMP PC ASI (Win32 x86 + MinHook + lazy BASS + fixed TXD loader)."
     }
   },
@@ -26,7 +26,7 @@
       "name": "Custom Cheetah",
       "type": "vehicle",
       "base_model_id": 415,
-      "auto_apply": true,
+      "auto_apply": false,
       "priority": "high",
       "tags": [
         "vehicle",
@@ -57,7 +57,7 @@
       "name": "SEB Tactical Skin",
       "type": "skin",
       "base_model_id": 287,
-      "auto_apply": true,
+      "auto_apply": false,
       "priority": "high",
       "tags": [
         "skin",
